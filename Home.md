@@ -1,1 +1,1 @@
-Welcome to the Bio709_GQProject wiki!
+![Figure 1](C:\Users\Owner\Desktop\plot(1).jpg)
